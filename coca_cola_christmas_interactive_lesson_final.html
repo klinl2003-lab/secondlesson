@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coca-Cola & Christmas — A0–A1 English Lesson</title>
+<style>
+:root{--red:#c8102e;--dark:#202124;--muted:#667085;--bg:#f6f7f9;--line:#e5e7eb;--green:#16834a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--dark);font:16px/1.5 Arial,sans-serif}
+header{background:linear-gradient(135deg,#a90020,#e32636);color:white;padding:28px 18px 34px}
+.wrap{max-width:850px;margin:auto;padding:0 16px}
+.kicker{font-size:12px;letter-spacing:1.5px;font-weight:bold;opacity:.85}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:8px 0}
+header p{max-width:650px;margin:10px 0 0;color:#ffe9ed}
+main{padding:22px 0 50px}
+.progress-wrap{background:white;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:16px}
+.progress-top{display:flex;justify-content:space-between;font-size:14px;font-weight:bold}
+.track{height:9px;background:#eee;border-radius:20px;overflow:hidden;margin-top:9px}
+.fill{height:100%;width:0;background:var(--red);transition:width .25s}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+nav a{font-size:13px;text-decoration:none;color:#444;background:white;border:1px solid var(--line);border-radius:30px;padding:7px 11px}
+nav a:hover{border-color:var(--red);color:var(--red)}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin:14px 0;box-shadow:0 2px 8px #1111}
+h2{font-size:22px;margin:0 0 5px}h3{font-size:17px;margin:18px 0 8px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 16px}
+.tag{display:inline-block;background:#fff0f2;color:#a90020;font-size:12px;font-weight:bold;padding:4px 9px;border-radius:20px;margin-bottom:9px}
+.reading{font-size:17px;line-height:1.8;background:#fff9f9;border-left:4px solid var(--red);padding:15px 17px;border-radius:8px}
+.word{display:inline-block;background:#ffe4e8;padding:0 4px;border-radius:4px}
+button,select{font:inherit}button{border:0;border-radius:9px;padding:10px 15px;background:var(--red);color:white;font-weight:bold;cursor:pointer}
+button:hover{filter:brightness(.94)}button.secondary{background:#f0f1f3;color:#333}
+button:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.task{padding:13px 0;border-bottom:1px solid #eee}.task:last-child{border:0}
+.task label{display:block;font-weight:600;margin-bottom:7px}
+select{width:100%;max-width:360px;padding:10px;border:1px solid #ccd0d5;border-radius:8px;background:white}
+.options{display:flex;gap:14px;flex-wrap:wrap}
+.options label{font-weight:normal;display:flex;align-items:center;gap:6px;cursor:pointer}
+input[type=radio]{accent-color:var(--red);width:17px;height:17px}
+.feedback{font-size:14px;margin-top:6px;font-weight:bold}.good{color:var(--green)}.bad{color:#bd263c}
+.result{display:none;margin-top:12px;padding:11px 13px;border-radius:9px;background:#f1f8f3;color:#17683d;font-weight:bold}
+.small{font-size:13px;color:var(--muted)}
+.speaking{background:#f7f8fa;border-radius:10px;padding:12px;margin:8px 0}
+details{margin-top:12px}summary{cursor:pointer;color:#a90020;font-weight:bold}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:10px}
+@media(max-width:520px){.card{padding:16px}.reading{font-size:16px}nav a{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">ENGLISH LESSON · A0–A1 · 20 MINUTES</div>
+<h1>🥤 Coca-Cola & Christmas</h1>
+<p>Read, learn new words and practise Present Simple. Готовый интерактивный урок для самостоятельной работы или занятия с преподавателем.</p>
+</div></header>
+<main class="wrap">
+<div class="progress-wrap">
+ <div class="progress-top"><span>Твой прогресс</span><span id="progressText">0 из 5 заданий</span></div>
+ <div class="track"><div class="fill" id="progressFill"></div></div>
+</div>
+<nav>
+<a href="#warmup">1. Warm-up</a><a href="#vocab">2. Vocabulary</a><a href="#reading">3. Reading</a><a href="#grammar">4. Grammar</a><a href="#verbs">5. Verbs</a><a href="#questions">7. Do / Does</a><a href="#speaking">8. Speaking</a>
+</nav>
+
+<section class="card" id="warmup">
+<span class="tag">3 MINUTES</span><h2>1. Warm-up ☕</h2><p class="sub">Ответь на вопросы устно. Можно использовать подсказки.</p>
+<div class="speaking"><b>Do you like Coca-Cola?</b><br><span class="small">Yes, I do. / No, I don't.</span></div>
+<div class="speaking"><b>What is your favourite drink?</b><br><span class="small">My favourite drink is ...</span></div>
+<div class="speaking"><b>Do you like Christmas?</b><br><span class="small">Yes, I do. / No, I don't.</span></div>
+<div class="speaking"><b>What is your favourite Christmas colour?</b><br><span class="small">My favourite colour is ...</span></div>
+</section>
+
+<section class="card" id="vocab">
+<span class="tag">5 MINUTES</span><h2>2. Vocabulary 📚</h2><p class="sub">Выбери правильный перевод каждого слова.</p>
+<div id="vocabQuestions"></div>
+<button onclick="checkVocab()">Проверить ответы</button> <button class="secondary" onclick="resetVocab()">Сбросить</button>
+<div class="result" id="vocabResult"></div>
+</section>
+
+<section class="card" id="reading">
+<span class="tag">5 MINUTES</span><h2>3. Reading 🎄</h2><p class="sub">Прочитай текст. Обрати внимание: все предложения в Present Simple.</p>
+<div class="reading">
+<b>Coca-Cola and Christmas</b><br>
+Coca-Cola is a famous <span class="word">drink</span>. It is popular all over the world.<br>
+Coca-Cola comes from the <span class="word">USA</span>. It starts in 1886. A man named John Pemberton makes this drink. He mixes syrup and water with gas.<br>
+His friend Frank Robinson gives the drink its name: Coca-Cola. He also makes the famous Coca-Cola logo.<br>
+Today, Coca-Cola is a big company. People in many countries drink Coca-Cola.<br>
+Coca-Cola also makes a famous Christmas advert. It shows big red trucks with bright lights. The trucks travel from town to town. People are happy to see them. They drink Coca-Cola and celebrate Christmas.<br>
+Coca-Cola is famous for its red colour, happy adverts and Christmas magic.
+</div>
+<h3>True or False?</h3>
+<p class="small">Выбери True (верно) или False (неверно).</p>
+<div id="trueFalse"></div>
+<button onclick="checkTF()">Проверить ответы</button> <button class="secondary" onclick="resetTF()">Сбросить</button>
+<div class="result" id="tfResult"></div>
+<h3>Find in the text 🔎</h3>
+<p>Найди и назови в тексте:</p>
+<ul><li>a year (год)</li><li>a country (страна)</li><li>a person's name (имя человека)</li><li>a colour (цвет)</li><li>a drink (напиток)</li></ul>
+</section>
+
+<section class="card" id="grammar">
+<span class="tag">4 MINUTES</span><h2>4. Grammar — Present Simple ✏️</h2>
+<p class="sub">Запомни правило и выбери правильную форму глагола.</p>
+<div class="reading" style="font-size:16px">
+<b>I / You / We / They</b> + verb<br>
+I like Coca-Cola. People drink Coca-Cola.<br><br>
+<b>He / She / It</b> + verb + <b>-s</b><br>
+Coca-Cola comes from the USA. John makes a drink.
+</div>
+<div id="grammarQuestions"></div>
+<button onclick="checkGrammar()">Проверить ответы</button> <button class="secondary" onclick="resetGrammar()">Сбросить</button>
+<div class="result" id="grammarResult"></div>
+</section>
+
+
+<section class="card" id="verbs">
+<span class="tag">5 MINUTES · EXTRA GRAMMAR</span><h2>5. Present Simple — Everyday Verbs 🔤</h2>
+<p class="sub">Повтори простые глаголы и выбери правильную форму. Помни: he / she / it + глагол с -s или -es.</p>
+<div class="reading" style="font-size:15px">
+<b>make</b> — делать / создавать · <b>do</b> — делать · <b>have</b> — иметь<br>
+<b>wish</b> — желать · <b>go</b> — идти / ездить · <b>build</b> — строить<br>
+<b>like</b> — нравиться · <b>play</b> — играть · <b>watch</b> — смотреть · <b>study</b> — учиться
+</div>
+<div id="verbQuestions"></div>
+<button onclick="checkVerbs()">Проверить ответы</button> <button class="secondary" onclick="resetVerbs()">Сбросить</button>
+<div class="result" id="verbResult"></div>
+</section>
+
+
+<section class="card" id="questions">
+<span class="tag">5 MINUTES · EXTRA GRAMMAR</span><h2>7. Present Simple — Negative & Questions ❓</h2>
+<p class="sub">Тренируем отрицания с don't / doesn't и вопросы с Do / Does.</p>
+<div class="reading" style="font-size:15px">
+<b>Отрицание:</b><br>
+I / You / We / They <b>don't</b> + verb — I don't like tea.<br>
+He / She / It <b>doesn't</b> + verb — She doesn't drink coffee.<br><br>
+<b>Вопрос:</b><br>
+<b>Do</b> I / you / we / they + verb? — Do you like music?<br>
+<b>Does</b> he / she / it + verb? — Does she play tennis?<br><br>
+Важно: после <b>doesn't</b> и <b>does</b> глагол идёт без -s: doesn't go, does he like?
+</div>
+<h3>A. Choose the correct negative form</h3>
+<div id="negativeQuestions"></div>
+<button onclick="checkNegatives()">Проверить ответы</button> <button class="secondary" onclick="resetNegatives()">Сбросить</button>
+<div class="result" id="negativeResult"></div>
+<h3>B. Choose Do or Does</h3>
+<div id="doDoesQuestions"></div>
+<button onclick="checkDoDoes()">Проверить ответы</button> <button class="secondary" onclick="resetDoDoes()">Сбросить</button>
+<div class="result" id="doDoesResult"></div>
+<h3>C. Make a question</h3>
+<p class="small">Выбери правильный вариант вопроса.</p>
+<div id="makeQuestionQuestions"></div>
+<button onclick="checkMakeQuestions()">Проверить ответы</button> <button class="secondary" onclick="resetMakeQuestions()">Сбросить</button>
+<div class="result" id="makeQuestionResult"></div>
+</section>
+
+<section class="card" id="speaking">
+<span class="tag">3 MINUTES</span><h2>8. Speaking 🗣️</h2><p class="sub">Ответь полным предложением. Нажми на подсказку, если нужна помощь.</p>
+<div class="speaking"><b>1. What is Coca-Cola?</b><details><summary>Подсказка</summary>It is a drink.</details></div>
+<div class="speaking"><b>2. Where does Coca-Cola come from?</b><details><summary>Подсказка</summary>It comes from the USA.</details></div>
+<div class="speaking"><b>3. Who makes Coca-Cola?</b><details><summary>Подсказка</summary>John Pemberton makes it.</details></div>
+<div class="speaking"><b>4. What colour are the trucks?</b><details><summary>Подсказка</summary>They are red.</details></div>
+<div class="speaking"><b>5. Do people like the Christmas trucks?</b><details><summary>Подсказка</summary>Yes, they do.</details></div>
+</section>
+
+<section class="card">
+<h2>⭐ Bonus: Complete the text</h2><p class="sub">Вставь слова: red · drink · USA · Christmas · happy</p>
+<div id="bonusQuestions"></div>
+<button onclick="checkBonus()">Проверить ответы</button> <button class="secondary" onclick="resetBonus()">Сбросить</button>
+<div class="result" id="bonusResult"></div>
+<details><summary>Показать ответы</summary><p>drink · USA · red · Christmas · happy</p></details>
+</section>
+
+<section class="card">
+<h2>🏁 Lesson complete!</h2>
+<p>Отличная работа! Ты прочитала текст, выучила новые слова и потренировала Present Simple.</p>
+<button onclick="window.print()">Распечатать урок / сохранить в PDF</button>
+<button class="secondary" onclick="window.scrollTo({top:0,behavior:'smooth'})">Наверх ↑</button>
+</section>
+</main>
+<footer>English A0–A1 · Coca-Cola & Christmas · Keep practising!</footer>
+<script>
+const vocab=[
+ ['famous','известный'],['drink','напиток'],['world','мир'],['friend','друг'],['truck','грузовик'],['bright','яркий'],['lights','огни'],['happy','счастливый'],['town','город']
+];
+const translations=['грузовик','мир','счастливый','напиток','яркий','друг','город','известный','огни'];
+const tf=[
+ ['Coca-Cola comes from the USA.',true],
+ ['Coca-Cola starts in 1995.',false],
+ ['John Pemberton makes Coca-Cola.',true],
+ ['Frank Robinson makes the Coca-Cola logo.',true],
+ ['The Christmas trucks are green.',false],
+ ['People are happy to see the trucks.',true]
+];
+const grammar=[
+ ['Coca-Cola (come / comes) from the USA.','comes','come'],
+ ['People (drink / drinks) Coca-Cola.','drink','drinks'],
+ ['John Pemberton (make / makes) a drink.','makes','make'],
+ ['The trucks (travel / travels) to towns.','travel','travels'],
+ ['Frank Robinson (give / gives) the drink its name.','gives','give']
+];
+const bonus=[
+ ['Coca-Cola is a famous _____.','drink'],
+ ['It comes from the _____.','USA'],
+ ['The Coca-Cola trucks are _____.','red'],
+ ['They come at _____.','Christmas'],
+ ['People are _____.','happy']
+];
+function renderSelectQuestions(id,data,opts,prefix){
+ document.getElementById(id).innerHTML=data.map((q,i)=>`<div class="task"><label>${i+1}. ${q[0]}</label><select id="${prefix}${i}"><option value="">— Выбери ответ —</option>${opts.map(o=>`<option>${o}</option>`).join('')}</select><div class="feedback" id="${prefix}f${i}"></div></div>`).join('');
+}
+function renderRadio(id,data,prefix){
+ document.getElementById(id).innerHTML=data.map((q,i)=>`<div class="task"><label>${i+1}. ${q[0]}</label><div class="options"><label><input type="radio" name="${prefix}${i}" value="true"> True</label><label><input type="radio" name="${prefix}${i}" value="false"> False</label></div><div class="feedback" id="${prefix}f${i}"></div></div>`).join('');
+}
+renderSelectQuestions('vocabQuestions',vocab.map(v=>[v[0]]),translations,'v');
+renderRadio('trueFalse',tf,'t');
+document.getElementById('grammarQuestions').innerHTML=grammar.map((q,i)=>`<div class="task"><label>${i+1}. ${q[0]}</label><div class="options"><label><input type="radio" name="g${i}" value="${q[1]}"> ${q[1]}</label><label><input type="radio" name="g${i}" value="${q[2]}"> ${q[2]}</label></div><div class="feedback" id="gf${i}"></div></div>`).join('');
+renderSelectQuestions('bonusQuestions',bonus.map(q=>[q[0]]),['drink','USA','red','Christmas','happy'],'b');
+function mark(id,ok,msg){let e=document.getElementById(id);e.textContent=msg;e.className='feedback '+(ok?'good':'bad')}
+function result(id,score,total){let e=document.getElementById(id);e.style.display='block';e.textContent=`Твой результат: ${score} из ${total}. ${score===total?'Отлично! Все ответы правильные!':'Хорошая попытка! Посмотри правильные ответы и попробуй ещё раз.'}`}
+function checkVocab(){let s=0;vocab.forEach((q,i)=>{let ok=document.getElementById('v'+i).value===q[1];if(ok)s++;mark('vf'+i,ok,ok?'Правильно!':'Правильный ответ: '+q[1])});result('vocabResult',s,vocab.length);done.vocab=true;updateProgress()}
+function resetVocab(){vocab.forEach((q,i)=>{document.getElementById('v'+i).value='';mark('vf'+i,true,'')});hide('vocabResult');done.vocab=false;updateProgress()}
+function checkTF(){let s=0;tf.forEach((q,i)=>{let a=document.querySelector(`input[name="t${i}"]:checked`);let ok=a&&a.value===String(q[1]);if(ok)s++;mark('tf'+i,!!ok,ok?'Правильно!':'Правильный ответ: '+(q[1]?'True':'False'))});result('tfResult',s,tf.length);done.reading=true;updateProgress()}
+function resetTF(){tf.forEach((q,i)=>{document.querySelectorAll(`input[name="t${i}"]`).forEach(x=>x.checked=false);mark('tf'+i,true,'')});hide('tfResult');done.reading=false;updateProgress()}
+function checkGrammar(){let s=0;grammar.forEach((q,i)=>{let a=document.querySelector(`input[name="g${i}"]:checked`);let ok=a&&a.value===q[1];if(ok)s++;mark('gf'+i,!!ok,ok?'Правильно!':'Правильный ответ: '+q[1])});result('grammarResult',s,grammar.length);done.grammar=true;updateProgress()}
+function resetGrammar(){grammar.forEach((q,i)=>{document.querySelectorAll(`input[name="g${i}"]`).forEach(x=>x.checked=false);mark('gf'+i,true,'')});hide('grammarResult');done.grammar=false;updateProgress()}
+function checkBonus(){let s=0;bonus.forEach((q,i)=>{let ok=document.getElementById('b'+i).value===q[1];if(ok)s++;mark('bf'+i,ok,ok?'Правильно!':'Правильный ответ: '+q[1])});result('bonusResult',s,bonus.length)}
+function resetBonus(){bonus.forEach((q,i)=>{document.getElementById('b'+i).value='';mark('bf'+i,true,'')});hide('bonusResult')}
+function hide(id){document.getElementById(id).style.display='none'}
+
+const verbs=[
+ ['I _____ my homework every day.','do',['does','do']],
+ ['She _____ breakfast at 8 o’clock.','has',['have','has']],
+ ['They _____ to school by bus.','go',['goes','go']],
+ ['He _____ a cake for his mum.','makes',['make','makes']],
+ ['We _____ you a Merry Christmas!','wish',['wishes','wish']],
+ ['My dad _____ houses.','builds',['build','builds']],
+ ['I _____ music.','like',['likes','like']],
+ ['She _____ tennis on Sundays.','plays',['play','plays']],
+ ['He _____ TV in the evening.','watches',['watch','watches']],
+ ['Anna _____ English at school.','studies',['study','studies']]
+];
+document.getElementById('verbQuestions').innerHTML=verbs.map((q,i)=>`<div class="task"><label>${i+1}. ${q[0]}</label><div class="options">${q[2].map(opt=>`<label><input type="radio" name="verb${i}" value="${opt}"> ${opt}</label>`).join('')}</div><div class="feedback" id="verbf${i}"></div></div>`).join('');
+function checkVerbs(){
+ let s=0;
+ verbs.forEach((q,i)=>{
+  let a=document.querySelector(`input[name="verb${i}"]:checked`);
+  let ok=a&&a.value===q[1];
+  if(ok)s++;
+  mark('verbf'+i,!!ok,ok?'Правильно!':'Правильный ответ: '+q[1]);
+ });
+ result('verbResult',s,verbs.length);
+ done.verbs=true;updateProgress();
+}
+function resetVerbs(){
+ verbs.forEach((q,i)=>{
+  document.querySelectorAll(`input[name="verb${i}"]`).forEach(x=>x.checked=false);
+  mark('verbf'+i,true,'');
+ });
+ hide('verbResult');done.verbs=false;updateProgress();
+}
+
+
+const negatives=[
+ ['I _____ (not / like) coffee.','don’t like',['doesn’t like','don’t like']],
+ ['She _____ (not / go) to school on Sunday.','doesn’t go',['don’t go','doesn’t go']],
+ ['They _____ (not / watch) TV in the morning.','don’t watch',['doesn’t watch','don’t watch']],
+ ['He _____ (not / have) a red car.','doesn’t have',['don’t have','doesn’t have']],
+ ['We _____ (not / play) tennis every day.','don’t play',['doesn’t play','don’t play']]
+];
+const doDoes=[
+ ['_____ you like Coca-Cola?','Do',['Do','Does']],
+ ['_____ your friend play football?','Does',['Do','Does']],
+ ['_____ they go to school by bus?','Do',['Do','Does']],
+ ['_____ he make breakfast?','Does',['Do','Does']],
+ ['_____ we have English today?','Do',['Do','Does']]
+];
+const makeQuestions=[
+ ['She likes music.','Does she like music?',['Do she likes music?','Does she like music?']],
+ ['They play tennis.','Do they play tennis?',['Does they play tennis?','Do they play tennis?']],
+ ['He goes to school.','Does he go to school?',['Does he goes to school?','Does he go to school?']],
+ ['You have a dog.','Do you have a dog?',['Does you have a dog?','Do you have a dog?']]
+];
+function renderChoiceSet(container,data,prefix){
+ document.getElementById(container).innerHTML=data.map((q,i)=>`<div class="task"><label>${i+1}. ${q[0]}</label><div class="options">${q[2].map(opt=>`<label><input type="radio" name="${prefix}${i}" value="${opt}"> ${opt}</label>`).join('')}</div><div class="feedback" id="${prefix}f${i}"></div></div>`).join('');
+}
+renderChoiceSet('negativeQuestions',negatives,'neg');
+renderChoiceSet('doDoesQuestions',doDoes,'dd');
+renderChoiceSet('makeQuestionQuestions',makeQuestions,'mq');
+function checkChoiceSet(data,prefix,resultId,doneKey){
+ let s=0;
+ data.forEach((q,i)=>{
+  let a=document.querySelector(`input[name="${prefix}${i}"]:checked`);
+  let ok=a&&a.value===q[1];
+  if(ok)s++;
+  mark(prefix+'f'+i,!!ok,ok?'Правильно!':'Правильный ответ: '+q[1]);
+ });
+ result(resultId,s,data.length);
+ if(doneKey){done[doneKey]=true;updateProgress();}
+}
+function resetChoiceSet(data,prefix,resultId,doneKey){
+ data.forEach((q,i)=>{
+  document.querySelectorAll(`input[name="${prefix}${i}"]`).forEach(x=>x.checked=false);
+  mark(prefix+'f'+i,true,'');
+ });
+ hide(resultId);
+ if(doneKey){done[doneKey]=false;updateProgress();}
+}
+function checkNegatives(){checkChoiceSet(negatives,'neg','negativeResult',null)}
+function resetNegatives(){resetChoiceSet(negatives,'neg','negativeResult',null)}
+function checkDoDoes(){checkChoiceSet(doDoes,'dd','doDoesResult',null)}
+function resetDoDoes(){resetChoiceSet(doDoes,'dd','doDoesResult',null)}
+function checkMakeQuestions(){checkChoiceSet(makeQuestions,'mq','makeQuestionResult','questions')}
+function resetMakeQuestions(){resetChoiceSet(makeQuestions,'mq','makeQuestionResult','questions')}
+
+let done={vocab:false,reading:false,grammar:false,verbs:false,questions:false};
+function updateProgress(){let n=Object.values(done).filter(Boolean).length;document.getElementById('progressText').textContent=n+' из 5 заданий';document.getElementById('progressFill').style.width=(n/5*100)+'%'}
+</script>
+</body></html>
